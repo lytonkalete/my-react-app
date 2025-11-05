@@ -1,23 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./App.css";
+import UserCard from "./components/UserCard";
+import Counter from "./components/Counter";
+import GreetingForm from "./components/GreetingForm";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container">
+      <h1>Introduction to React.js</h1>
+      <p>Understanding props, state, and event handling in React.</p>
+
+      <section>
+        <h2>1. UserCard (Props)</h2>
+        <UserCard name="Angel" course="BSc IT" email="angeln@gmail.com" />
+        <UserCard name="Aisha" course="Diploma in CS" email="aisha@gmail.com" />
+      </section>
+
+      <section>
+        <h2>2. Counter (useState & Events)</h2>
+        <Counter />
+      </section>
+
+      <section>
+        <h2>3. Greeting Form (State & Forms)</h2>
+        <GreetingForm />
+      </section>
     </div>
   );
 }
