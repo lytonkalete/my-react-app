@@ -3,6 +3,7 @@ import "./App.css";
 import UserCard from "./components/UserCard";
 import Counter from "./components/Counter";
 import GreetingForm from "./components/GreetingForm";
+import UsersList from "./components/UsersList";
 
 function App() {
   return (
@@ -25,8 +26,13 @@ function App() {
         <h2>3. Greeting Form (State & Forms)</h2>
         <GreetingForm />
       </section>
+      <section>
+        <h2>4. Users List (Fetching Data & useEffect)</h2>
+        <UsersList />
+      </section>
     </div>
   );
 }
 
 export default App;
+

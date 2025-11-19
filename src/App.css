@@ -46,3 +46,47 @@ section {
 .success {
   color: green;
 }
+
+.users-container {
+  margin: 0%;
+  padding: 10px;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.refresh-btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.loading {
+  color: gray;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.users-list {
+  list-style: none;
+  padding: 0;
+  margin: 0cm;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding-left: 0cm;
+  
+}
+
+.user-item {
+  padding: 6px 0;
+  border-bottom: 1px solid #ddd;
+  margin-left: 0cm;
+  border-radius: 0%;
+}
+
